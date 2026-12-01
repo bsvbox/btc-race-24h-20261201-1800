@@ -9,7 +9,7 @@ TrendPullback: a slow, selective cbBTC paper-trading bot for make.fun's "Race a 
 ## Run it
 
 ```sh
-python3 -P -s main.py
+node main.ts
 ```
 
 ---
