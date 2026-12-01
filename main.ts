@@ -270,7 +270,9 @@ class Strategy {
 
 const strategy = new Strategy();
 
-await runBars({
+// No top-level await: like the kit's baselines, the readline loop in runBars
+// keeps the process alive until done.
+runBars({
   onBatch(state, batch) {
     strategy.applyFills(batch, state.seq);
     return strategy.decide(state, batch);
